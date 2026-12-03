@@ -1,0 +1,22 @@
+{
+  "cores": {
+    "destaque": "#FFBC00",
+    "verde": "#37CA37",
+    "azul": "#188BF6",
+    "fundo": "#0E1D3A",
+    "texto": "#FFFFFF",
+    "cinza": "#596680"
+  },
+  "fontes": {
+    "black": "Poppins-Black",
+    "extrabold": "Poppins-ExtraBold",
+    "semibold": "Poppins-SemiBold"
+  },
+  "logo": "",
+  "chat_cabecalho": "Assistente IA",
+  "cta": {
+    "l1": "CLICA NO LINK DA BIO",
+    "l2": "E CONHEÇA O",
+    "l3": "SEU PRODUTO"
+  }
+}

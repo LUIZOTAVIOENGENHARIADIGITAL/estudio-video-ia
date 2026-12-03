@@ -1,0 +1,13 @@
+{
+  "nome": "EXEMPLO_01",
+  "clips": ["parte1.mp4"],
+  "velocidade": 1.0,
+  "elementos": [
+    {"tipo": "hook", "l1": "SEU ASSISTENTE", "l2": "AGORA TRABALHA SOZINHO", "ate": "pedi-0.1"},
+    {"tipo": "chat", "de": "pedi", "ate": "pronto-0.1", "texto": "Todo dia às 8h, me manda\ro resumo das vendas", "digita_de": "pedi+0.2", "digita_ate": "fim:vendas"},
+    {"tipo": "pill", "de": "pronto", "ate": "agora", "texto": "ROTINA CRIADA", "cor": "verde"},
+    {"tipo": "notif", "de": "agora", "ate": "três-0.1", "titulo": "Assistente IA  ·  08:00", "corpo": "Ontem: 12 vendas\r3 propostas abertas"},
+    {"tipo": "lista", "de": "três", "ate": "clica-0.1", "titulo": "SERVE PARA", "itens": ["RELATÓRIOS", "LEMBRETES", "FOLLOW-UP"], "palavras": ["relatórios", "lembretes", "follow"]},
+    {"tipo": "cta", "de": "clica"}
+  ]
+}

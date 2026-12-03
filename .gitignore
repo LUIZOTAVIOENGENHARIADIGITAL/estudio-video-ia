@@ -1,0 +1,26 @@
+# Conteúdo pessoal do usuário — NUNCA versionar
+minhas-referencias/
+projetos/*
+!projetos/.gitkeep
+ESTADO.md
+config.json
+
+# Mídia e arquivos gerados
+*.mp4
+*.mov
+*.MOV
+*.m4a
+*.aep
+*.prproj
+assets/yunet.onnx
+assets/sfx/*.wav
+assets/musica/*.wav
+**/.tmp/
+**/Salvamento automático/
+**/Adobe Premiere Pro Auto-Save/
+
+# Sistema
+.DS_Store
+__pycache__/
+*.pyc
+.env
